@@ -4,11 +4,301 @@
 
 body {
   margin: 16px;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
-    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+    Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   background-color: #fafafa;
   color: #212121;
   line-height: 1.5;
+}
+
+/* TASK 1*/
+/* Базове скидання стилів списків і заголовків */
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+h2 {
+  margin: 0;
+}
+
+/* Головний контейнер списку категорій */
+#categories {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #ffffff;
+}
+
+/* Окрема картка категорії (Animals, Products, Technologies) */
+#categories .item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 16px;
+  width: 392px;
+  padding: 16px;
+  border-radius: 8px;
+  background-color: #f6f6fe;
+}
+
+/* Заголовок категорії */
+#categories .item h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33333;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+}
+
+/* Вкладений список пунктів */
+#categories .item ul {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 8px;
+  width: 360px;
+}
+
+/* Кожен елемент списку в рамочці */
+#categories .item ul li {
+  display: flex;
+  align-items: center;
+  width: 360px;
+  height: 40px;
+  padding: 8px 16px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+}
+
+/* Task 2 */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  column-gap: 24px;
+  row-gap: 48px;
+  width: 1440px;
+  height: 848px;
+  margin: 0 auto;
+  padding: 100px 156px;
+  list-style: none;
+  background-color: #fff;
+}
+
+.gallery li {
+  width: 360px;
+  height: 300px;
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Task 3 */
+/* Білий блок з інпутом і привітанням */
+body:has(#name-input) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 16px;
+  width: 408px;
+  min-height: 136px;
+  margin: 24px auto;
+  padding: 24px;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+/* Поле вводу (рамка) */
+#name-input {
+  width: 360px;
+  height: 40px;
+  padding: 8px 16px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  background-color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+  outline: none;
+}
+
+#name-input::placeholder {
+  color: #808080;
+}
+
+#name-input:focus {
+  border-color: #2e2f42;
+}
+
+/* Заголовок привітання */
+#name-input + h1 {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+}
+
+/* Task 4 */
+/* Загальний блок форми логіна */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 16px;
+  width: 408px;
+  height: 256px;
+  margin: 24px auto;
+  padding: 24px;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+/* Рядок з підписом та інпутом */
+.login-form label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 8px;
+  width: 360px;
+  height: 72px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+}
+
+/* Поле вводу всередині label */
+.login-form input {
+  width: 360px;
+  height: 40px;
+  padding: 8px 16px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  background-color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+  outline: none;
+}
+
+.login-form input:hover {
+  border-color: #000;
+}
+
+.login-form input:focus {
+  border-color: #4e75ff;
+}
+
+/* Кнопка сабміту */
+.login-form button[type='submit'] {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 86px;
+  height: 40px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4e75ff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #fff;
+  cursor: pointer;
+}
+
+.login-form button[type='submit']:hover,
+.login-form button[type='submit']:focus {
+  background-color: #6c8cff;
+}
+
+/* Віджет зміни кольору (Задача 5) */
+.widget {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 10px;
+  width: 345px;
+  height: 280px;
+  margin: 24px auto;
+  padding: 100px 88px;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.widget p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+}
+
+.widget .change-color {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 148px;
+  height: 40px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4e75ff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #fff;
+  cursor: pointer;
+}
+
+.widget .change-color:hover,
+.widget .change-color:focus {
+  background-color: #6c8cff;
 }
